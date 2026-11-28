@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="250" viewBox="0 0 660 250" role="img" aria-labelledby="title desc">
+<title id="title">LeetCode statistics for ranjan_22054204</title>
+<desc id="desc">570 total solved: 279 Easy, 248 Medium, 43 Hard. The ring shows the distribution of solved problems.</desc>
+<rect x="2" y="2" width="656" height="246" rx="12" fill="#0d1117" stroke="#303d50" stroke-width="1.5"/>
+<g transform="translate(25,20)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4">
+<path d="M22 0 L5 17 Q-1 23 5 29 L17 41 Q23 47 30 41 L36 35" stroke="#ffa116"/>
+<path d="M11 23 H39" stroke="#e6edf3"/>
+<path d="M22 0 L12 10" stroke="#e6edf3"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="82" y="40" font-size="22" font-weight="bold" fill="#e6edf3" font-family="monospace">ranjan_22054204</text>
+<text x="83" y="59" font-size="12" fill="#8b949e">LeetCode · Problem Solving</text>
+<line x1="25" x2="635" y1="77" y2="77" stroke="#263141"/>
+<circle cx="118" cy="159" r="63" fill="none" stroke="#212c3a" stroke-width="9"/>
+<circle cx="118" cy="159" r="63" fill="none" stroke="#2ec4a6" stroke-width="9" stroke-dasharray="189.754 206.087" stroke-dashoffset="0.000" transform="rotate(-90 118 159)"/><circle cx="118" cy="159" r="63" fill="none" stroke="#ffb454" stroke-width="9" stroke-dasharray="168.225 227.615" stroke-dashoffset="-193.754" transform="rotate(-90 118 159)"/><circle cx="118" cy="159" r="63" fill="none" stroke="#f07178" stroke-width="9" stroke-dasharray="25.862 369.979" stroke-dashoffset="-365.979" transform="rotate(-90 118 159)"/>
+<text x="118" y="164" text-anchor="middle" font-size="41" font-weight="bold" fill="#f0f6fc">570</text>
+<text x="118" y="185" text-anchor="middle" font-size="12" fill="#8b949e">Total solved</text>
+<rect x="222" y="91" width="410" height="39" rx="6" fill="#151e2a"/>
+<circle cx="242" cy="110" r="4" fill="#2ec4a6"/>
+<text x="258" y="116" font-size="16" font-weight="600" fill="#2ec4a6">Easy</text>
+<text x="610" y="118" text-anchor="end" font-size="23" font-weight="bold" fill="#e6edf3">279</text><rect x="222" y="138" width="410" height="39" rx="6" fill="#151e2a"/>
+<circle cx="242" cy="157" r="4" fill="#ffb454"/>
+<text x="258" y="163" font-size="16" font-weight="600" fill="#ffb454">Medium</text>
+<text x="610" y="165" text-anchor="end" font-size="23" font-weight="bold" fill="#e6edf3">248</text><rect x="222" y="185" width="410" height="39" rx="6" fill="#151e2a"/>
+<circle cx="242" cy="204" r="4" fill="#f07178"/>
+<text x="258" y="210" font-size="16" font-weight="600" fill="#f07178">Hard</text>
+<text x="610" y="212" text-anchor="end" font-size="23" font-weight="bold" fill="#e6edf3">43</text>
+</g>
+</svg>
