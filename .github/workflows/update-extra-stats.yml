@@ -3,7 +3,7 @@ name: Update GFG and TUF cards
 on:
   workflow_dispatch:
   schedule:
-    - cron: '43 */6 * * *'
+    - cron: '4-59/5 * * * *'
 
 permissions:
   contents: write
