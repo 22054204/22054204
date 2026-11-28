@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,30:162032,70:3b82f6,100:00f2fe&height=220&section=header&text=RANJAN%20SHARMA&fontSize=52&fontAlignY=36&fontColor=ffffff&desc=Software%20Engineering%20%7C%20Java%20Backend&descAlignY=56&descAlign=50&descSize=18" width="100%" alt="Ranjan Sharma - Software Engineering | Java Backend" />
 
   <a href="https://ranjan-22054204.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Java+%26+Backend+Development;Data+Structures+%26+Algorithms;Computer+Science+Graduate+%40+KIIT" alt="Java, Backend Development and Problem Solving" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Java+%26+Backend+Development;Data+Structures+%26+Algorithms;Computer+Science+Graduate+%40+KIIT" alt="Java, Backend Development and Problem Solving" />
   </a>
 
   <br/>
@@ -71,6 +71,43 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
   </a>
   <a href="https://takeuforward.org/profile/ranjan_22054204">
     <img src="./assets/tuf.svg" width="320" alt="takeUforward Stats" />
+  </a>
+
+  <br/>
+  <sub>Scheduled refresh every 5 minutes via GitHub Actions.</sub>
+
+</div>
+
+### 🔗 Coding Profiles
+
+<div align="center">
+
+  <a href="https://leetcode.com/u/ranjan_22054204/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+  </a>
+  <a href="https://www.geeksforgeeks.org/profile/ranjan22054204">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+  </a>
+  <a href="https://takeuforward.org/profile/ranjan_22054204">
+    <img src="https://img.shields.io/badge/takeUforward-E53935?style=for-the-badge&logoColor=white" alt="takeUforward"/>
+  </a>
+  <a href="https://www.hackerrank.com/ranjan_22054204">
+    <img src="https://img.shields.io/badge/HackerRank-00A854?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+  </a>
+
+  <br/>
+
+  <a href="https://www.codechef.com/users/ranjan22054204">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  </a>
+  <a href="https://codeforces.com/profile/ranjan_22054204">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+  </a>
+  <a href="https://www.hackerearth.com/@22054204">
+    <img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth"/>
+  </a>
+  <a href="https://kaggle.com/ranjansharma4204">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
 
 </div>
