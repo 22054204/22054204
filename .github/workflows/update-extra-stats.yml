@@ -1,0 +1,44 @@
+name: Update GFG and TUF cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-card
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Refresh GFG and TUF
+        id: refresh
+        continue-on-error: true
+        run: python3 scripts/update_extra_stats.py
+
+      - name: Commit successful updates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/gfg.svg assets/tuf.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m 'Update GFG and TUF solved counts'
+          git pull --rebase origin "${{ github.event.repository.default_branch }}"
+          git push origin HEAD:"${{ github.event.repository.default_branch }}"
+
+      - name: Report any failed fetch
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1
