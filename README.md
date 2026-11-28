@@ -1,9 +1,9 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,30:162032,70:3b82f6,100:00f2fe&height=220&section=header&text=RANJAN%20SHARMA&fontSize=52&fontAlignY=36&fontColor=ffffff&desc=Software%20Engineering%20%7C%20Java%20Backend&descAlignY=56&descAlign=50&descSize=18" width="100%" alt="Ranjan Sharma - Software Engineering | Java Backend" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,30:162032,70:3b82f6,100:00f2fe&height=160&section=header&text=RANJAN%20SHARMA&fontSize=44&fontAlignY=34&fontColor=ffffff&desc=Software%20Engineering%20%7C%20Java%20Backend&descAlignY=58&descAlign=50&descSize=16" width="100%" alt="Ranjan Sharma - Software Engineering | Java Backend" />
 
   <a href="https://ranjan-22054204.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Java+%26+Backend+Development;Data+Structures+%26+Algorithms;Computer+Science+Graduate+%40+KIIT" alt="Java, Backend Development and Problem Solving" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=34&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Java+%26+Backend+Development;Data+Structures+%26+Algorithms;Computer+Science+Graduate+%40+KIIT" alt="Java, Backend Development and Problem Solving" />
   </a>
 
   <br/>
@@ -13,8 +13,7 @@
   <a href="https://leetcode.com/u/ranjan_22054204/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="mailto:ranjan22054204@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-  <br/><br/>
-
+  <br/>
   <img src="https://komarev.com/ghpvc/?username=22054204&label=Profile%20Views&color=0078D4&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Open%20to-SDE%20%2F%20Backend%20Roles-2ea44f?style=flat-square" alt="Open to SDE and Backend roles" />
 
@@ -26,14 +25,20 @@
 
 Computer Science & Engineering graduate from **KIIT University (2026)**, focused on Java, backend development and problem solving.
 
-| | |
-| :--- | :--- |
-| 🎓 **Education** | B.Tech CSE · 7.84/10 CGPA |
-| ☕ **Core Skills** | Java · DSA · SQL · JDBC |
-| 🌱 **Currently Learning** | Spring Boot · REST APIs |
-| 🧠 **Problem Solving** | 600+ DSA problems solved |
-| 💼 **Open To** | SDE · Java Backend roles |
-| 📍 **Location** | Jammu, India · Open to relocation |
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><b>🎓 Education</b><br/>B.Tech CSE · 7.84/10 CGPA</td>
+<td width="50%" valign="top"><b>☕ Core Skills</b><br/>Java · DSA · SQL · JDBC</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>🌱 Currently Learning</b><br/>Spring Boot · REST APIs</td>
+<td width="50%" valign="top"><b>🧠 Problem Solving</b><br/>600+ DSA problems solved</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>💼 Open To</b><br/>SDE · Java Backend roles</td>
+<td width="50%" valign="top"><b>📍 Location</b><br/>Jammu, India · Open to relocation</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e17,70:3b82f6,100:00f2fe&height=3&section=header" width="100%" alt="" />
 
@@ -41,16 +46,9 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
 
 <table width="100%">
 <tr>
-<td width="30%"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=java,python,c" alt="Java, Python, C" /><br/><sub>Java (primary) · SQL · Python · C</sub></td>
-</tr>
-<tr>
-<td><b>Backend &amp; Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mysql,spring" alt="MySQL and Spring" /><br/><sub>MySQL · JDBC · OOP · DBMS · Spring Boot (learning)</sub></td>
-</tr>
-<tr>
-<td><b>Development Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,idea,vscode" alt="Git, GitHub, IntelliJ IDEA, VS Code" /><br/><sub>Git · GitHub · IntelliJ IDEA · VS Code · MySQL Workbench</sub></td>
+<td width="33%" align="center" valign="top"><b>Languages</b><br/><img src="https://skillicons.dev/icons?i=java,python,c" width="126" alt="Java, Python, C" /><br/><sub>Java (primary) · SQL · Python · C</sub></td>
+<td width="33%" align="center" valign="top"><b>Backend &amp; Databases</b><br/><img src="https://skillicons.dev/icons?i=mysql,spring" width="82" alt="MySQL and Spring" /><br/><sub>MySQL · JDBC · OOP · DBMS · Spring Boot (learning)</sub></td>
+<td width="34%" align="center" valign="top"><b>Development Tools</b><br/><img src="https://skillicons.dev/icons?i=git,github,idea,vscode" width="168" alt="Git, GitHub, IntelliJ IDEA, VS Code" /><br/><sub>Git · GitHub · IntelliJ IDEA · VS Code · MySQL Workbench</sub></td>
 </tr>
 </table>
 
@@ -61,16 +59,14 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
 <div align="center">
 
   <a href="https://leetcode.com/u/ranjan_22054204/">
-    <img src="./assets/leetcode.svg" width="660" alt="LeetCode Stats" />
+    <img src="./assets/leetcode.svg" width="640" alt="LeetCode Stats" />
   </a>
-
   <br/>
-
   <a href="https://www.geeksforgeeks.org/profile/ranjan22054204">
-    <img src="./assets/gfg.svg" width="320" alt="GeeksforGeeks Stats" />
+    <img src="./assets/gfg.svg" width="316" alt="GeeksforGeeks Stats" />
   </a>
   <a href="https://takeuforward.org/profile/ranjan_22054204">
-    <img src="./assets/tuf.svg" width="320" alt="takeUforward Stats" />
+    <img src="./assets/tuf.svg" width="316" alt="takeUforward Stats" />
   </a>
 
   <br/>
@@ -94,9 +90,6 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
   <a href="https://www.hackerrank.com/ranjan_22054204">
     <img src="https://img.shields.io/badge/HackerRank-00A854?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
-
-  <br/>
-
   <a href="https://www.codechef.com/users/ranjan22054204">
     <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
   </a>
@@ -123,13 +116,11 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
       <td width="50%" align="center"><img src="https://streak-stats.demolab.com/?user=22054204&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=10&amp;background=0d1117" width="100%" alt="GitHub Streak" /></td>
     </tr>
   </table>
-  <br/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=22054204&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=10&amp;bg_color=0d1117" width="60%" alt="Repository Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=22054204&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=10&amp;bg_color=0d1117" width="48%" alt="Repository Languages" />
 </div>
 
 <div align="center">
-  <br/>
   <sub>Building skills. Solving problems. Writing clean code.</sub>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,30:162032,70:3b82f6,100:00f2fe&height=100&section=footer" width="100%" alt="" />
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,30:162032,70:3b82f6,100:00f2fe&height=60&section=footer" width="100%" alt="" />
 </div>
