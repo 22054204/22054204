@@ -61,34 +61,60 @@ class VisibleText(HTMLParser):
         if not self.hidden and data.strip(): self.parts.append(data.strip())
 
 def tuf_html_parse(html):
-    p=VisibleText(); p.feed(html)
-    text=' '.join(p.parts)
-    start=re.search(r'DSA Progress',text,re.I)
-    if not start: raise ValueError('DSA section not found')
-    section=text[start.end():]
-    section=re.split(r'DSA Topic-wise Analysis|At a Glance',section, maxsplit=1, flags=re.I)[0]
-    def count(label):
-        m=re.search(r'\b'+label+r'\s*([\d,]+)\s*/\s*[\d,]+',section,re.I)
-        if not m: raise ValueError(f'{label} missing')
-        return int(m.group(1).replace(',',''))
-    rows=[(k,count(k)) for k in ('Basic','Core','Pro')]
-    m=re.search(r'(?:DSA Progress\s*)?([\d,]+)\s*/\s*[\d,]+',section)
-    if not m: raise ValueError('DSA total missing')
-    return validate(int(m.group(1).replace(',','')),rows)
+    p = VisibleText()
+    p.feed(html)
+    text = ' '.join(p.parts)
+    # The profile also contains linked platforms and hidden tabs. Match a
+    # complete TUF-specific group, not the first fraction on the page.
+    sections = re.findall(r'DSA Progress(.*?)(?=DSA Topic-wise Analysis|At a Glance|$)', text, re.I | re.S)
+    summary = re.search(r'At a Glance\s+.*?Problems solved\s*([\d,]+)', text, re.I | re.S)
+    expected = int(summary.group(1).replace(',', '')) if summary else None
+    frac = r'([\d,]+)\s*/\s*[\d,]+'
+    pattern = re.compile(r'\bBasic\s*'+frac+r'\s*Core\s*'+frac+r'\s*Pro\s*'+frac, re.I)
+    candidates = []
+    for section in sections:
+        for match in pattern.finditer(section):
+            rows = [(label, int(value.replace(',', ''))) for label, value in zip(('Basic','Core','Pro'), match.groups())]
+            total = sum(n for _, n in rows)
+            preceding = list(re.finditer(frac, section[:match.start()]))
+            reported = int(preceding[-1].group(1).replace(',', '')) if preceding else None
+            if expected is not None and total != expected:
+                continue
+            if expected is None and reported != total:
+                continue
+            candidates.append((total, rows))
+    if not candidates or any(item != candidates[0] for item in candidates):
+        raise ValueError(f'No unambiguous TUF difficulty group (profile total={expected})')
+    return candidates[0]
+
 
 def tuf_api_parse(payload):
-    if payload.get('status') != 'success': raise ValueError('TUF API error')
-    d=payload['data']; raw={k.lower():v for k,v in d['byDifficulty'].items()}
-    # Community API uses its own difficulty names. Preserve them if provided.
-    keys=('basic','core','pro') if all(k in raw for k in ('basic','core','pro')) else ('easy','medium','hard')
-    return validate(d['totalSolved'], [(k.capitalize(),raw[k]) for k in keys])
+    if payload.get('status') != 'success':
+        raise ValueError('TUF API error')
+    d = payload['data']
+    raw = {k.lower(): v for k, v in d['byDifficulty'].items()}
+    # Some responses contain unused zero-valued fields. Try each complete
+    # set and accept only a set whose sum matches the reported total.
+    for keys in (('basic','core','pro'), ('easy','medium','hard')):
+        if all(k in raw for k in keys):
+            try:
+                return validate(d['totalSolved'], [(k.capitalize(), raw[k]) for k in keys])
+            except ValueError:
+                pass
+    raise ValueError(f'TUF API total={d.get("totalSolved")}, difficulty={raw}')
+
 
 def get_tuf():
     try:
-        return tuf_html_parse(fetch(f'https://takeuforward.org/profile/{TUF}'))
+        result = tuf_html_parse(fetch(f'https://takeuforward.org/profile/{TUF}'))
+        print('TUF source: public profile')
+        return result
     except Exception as exc:
         print(f'TUF profile parse failed; trying community API: {exc}')
-        return tuf_api_parse(json.loads(fetch(f'https://tuf-stats.tashif.codes/{TUF}/stats')))
+    result = tuf_api_parse(json.loads(fetch(f'https://tuf-stats.tashif.codes/{TUF}/stats')))
+    print('TUF source: community API')
+    return result
+
 
 def render(platform, username, accent, total, rows):
     unknown=total is None
