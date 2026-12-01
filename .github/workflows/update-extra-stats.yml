@@ -2,8 +2,13 @@ name: Update GFG and TUF cards
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-extra-stats.yml'
+      - 'scripts/update_extra_stats.py'
   schedule:
-    - cron: '4-59/5 * * * *'
+    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
 
 permissions:
   contents: write
