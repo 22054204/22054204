@@ -33,7 +33,13 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/leetcode.svg
+          # Change the image URL only when its SVG content changes.
+          for card in leetcode; do
+            version=$(git hash-object "assets/$card.svg")
+            sed -i -E "s#src=\"https://raw\\.githubusercontent\\.com/22054204/22054204/main/assets/${card}\\.svg\\?v=[0-9a-f]+\"#src=\"https://raw.githubusercontent.com/22054204/22054204/main/assets/${card}.svg?v=${version}\"#" README.md
+            grep -Fq "assets/${card}.svg?v=${version}\"" README.md || { echo "Could not update image link: $card"; exit 1; }
+          done
+          git add assets/leetcode.svg README.md
           if git diff --cached --quiet; then
             echo 'No changes to solved counts.'
             exit 0
