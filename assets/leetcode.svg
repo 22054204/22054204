@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="250" viewBox="0 0 660 250" role="img" aria-labelledby="title desc">
 <title id="title">LeetCode statistics for ranjan_22054204</title>
-<desc id="desc">575 total solved: 280 Easy, 251 Medium, 44 Hard. The ring shows the distribution of solved problems.</desc>
+<desc id="desc">576 total solved: 281 Easy, 251 Medium, 44 Hard. The ring shows the distribution of solved problems.</desc>
 <rect x="2" y="2" width="656" height="246" rx="12" fill="#0d1117" stroke="#303d50" stroke-width="1.5"/>
 <g transform="translate(25,20)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4">
 <path d="M22 0 L5 17 Q-1 23 5 29 L17 41 Q23 47 30 41 L36 35" stroke="#ffa116"/>
@@ -12,13 +12,13 @@
 <text x="83" y="59" font-size="12" fill="#8b949e">LeetCode · Problem Solving</text>
 <line x1="25" x2="635" y1="77" y2="77" stroke="#263141"/>
 <circle cx="118" cy="159" r="63" fill="none" stroke="#212c3a" stroke-width="9"/>
-<circle cx="118" cy="159" r="63" fill="none" stroke="#2ec4a6" stroke-width="9" stroke-dasharray="188.757 207.083" stroke-dashoffset="0.000" transform="rotate(-90 118 159)"/><circle cx="118" cy="159" r="63" fill="none" stroke="#ffb454" stroke-width="9" stroke-dasharray="168.793 227.048" stroke-dashoffset="-192.757" transform="rotate(-90 118 159)"/><circle cx="118" cy="159" r="63" fill="none" stroke="#f07178" stroke-width="9" stroke-dasharray="26.290 369.550" stroke-dashoffset="-365.550" transform="rotate(-90 118 159)"/>
-<text x="118" y="164" text-anchor="middle" font-size="41" font-weight="bold" fill="#f0f6fc">575</text>
+<circle cx="118" cy="159" r="63" fill="none" stroke="#2ec4a6" stroke-width="9" stroke-dasharray="189.110 206.731" stroke-dashoffset="0.000" transform="rotate(-90 118 159)"/><circle cx="118" cy="159" r="63" fill="none" stroke="#ffb454" stroke-width="9" stroke-dasharray="168.493 227.348" stroke-dashoffset="-193.110" transform="rotate(-90 118 159)"/><circle cx="118" cy="159" r="63" fill="none" stroke="#f07178" stroke-width="9" stroke-dasharray="26.238 369.603" stroke-dashoffset="-365.603" transform="rotate(-90 118 159)"/>
+<text x="118" y="164" text-anchor="middle" font-size="41" font-weight="bold" fill="#f0f6fc">576</text>
 <text x="118" y="185" text-anchor="middle" font-size="12" fill="#8b949e">Total solved</text>
 <rect x="222" y="91" width="410" height="39" rx="6" fill="#151e2a"/>
 <circle cx="242" cy="110" r="4" fill="#2ec4a6"/>
 <text x="258" y="116" font-size="16" font-weight="600" fill="#2ec4a6">Easy</text>
-<text x="610" y="118" text-anchor="end" font-size="23" font-weight="bold" fill="#e6edf3">280</text><rect x="222" y="138" width="410" height="39" rx="6" fill="#151e2a"/>
+<text x="610" y="118" text-anchor="end" font-size="23" font-weight="bold" fill="#e6edf3">281</text><rect x="222" y="138" width="410" height="39" rx="6" fill="#151e2a"/>
 <circle cx="242" cy="157" r="4" fill="#ffb454"/>
 <text x="258" y="163" font-size="16" font-weight="600" fill="#ffb454">Medium</text>
 <text x="610" y="165" text-anchor="end" font-size="23" font-weight="bold" fill="#e6edf3">251</text><rect x="222" y="185" width="410" height="39" rx="6" fill="#151e2a"/>
