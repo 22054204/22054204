@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: leetcode-card
+  group: update-leetcode
   cancel-in-progress: false
 
 jobs:
@@ -36,7 +36,7 @@ jobs:
           # Change the image URL only when its SVG content changes.
           for card in leetcode; do
             version=$(git hash-object "assets/$card.svg")
-            sed -i -E "s#src=\"https://raw\\.githubusercontent\\.com/22054204/22054204/main/assets/${card}\\.svg\\?v=[0-9a-f]+\"#src=\"https://raw.githubusercontent.com/22054204/22054204/main/assets/${card}.svg?v=${version}\"#" README.md
+            sed -i -E "s#src=\"https://raw\\.githubusercontent\\.com/22054204/22054204/main/assets/${card}\\.svg(\\?v=[0-9a-f]+)?\"#src=\"https://raw.githubusercontent.com/22054204/22054204/main/assets/${card}.svg?v=${version}\"#" README.md
             grep -Fq "assets/${card}.svg?v=${version}\"" README.md || { echo "Could not update image link: $card"; exit 1; }
           done
           git add assets/leetcode.svg README.md
@@ -45,5 +45,12 @@ jobs:
             exit 0
           fi
           git commit -m 'Update LeetCode solved counts'
-          git pull --rebase origin "${{ github.event.repository.default_branch }}"
-          git push origin HEAD:"${{ github.event.repository.default_branch }}"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "${{ github.event.repository.default_branch }}" &&
+               git push origin HEAD:"${{ github.event.repository.default_branch }}"; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 2
+          done
+          exit 1

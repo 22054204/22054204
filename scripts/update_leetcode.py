@@ -3,6 +3,7 @@ import math
 import sys
 import time
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 USERNAME = 'ranjan_22054204'
@@ -35,6 +36,12 @@ def get_counts():
             if counts['All'] != sum(counts[k] for k in ('Easy', 'Medium', 'Hard')):
                 raise ValueError('Inconsistent counts')
             return counts
+        except HTTPError as e:
+            if attempt == 2 or e.code in (400, 401, 403, 404):
+                raise RuntimeError('LeetCode fetch failed; keeping last successful SVG') from e
+            retry_after = e.headers.get('Retry-After') if e.headers else None
+            delay = min(20, int(retry_after)) if retry_after and retry_after.isdigit() else 5 * (attempt + 1)
+            time.sleep(delay)
         except Exception as e:
             if attempt == 2:
                 raise RuntimeError('LeetCode fetch failed; keeping last successful SVG') from e
@@ -82,7 +89,7 @@ def render(counts):
 
 
 if __name__ == '__main__':
-    counts = {'All': 570, 'Easy': 279, 'Medium': 248, 'Hard': 43} if '--snapshot' in sys.argv else get_counts()
+    counts = get_counts()
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(render(counts), encoding='utf-8')
     print(f'Updated {OUTPUT}: {counts}')

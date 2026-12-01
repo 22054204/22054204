@@ -1,9 +1,11 @@
 import json
 import re
 import sys
+import time
 from html.parser import HTMLParser
 from html import escape
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,8 +15,20 @@ PALETTE = {'School / Basic':'#93a8bc','Basic':'#2ec4a6','Core':'#ffb454','Pro':'
 
 def fetch(url):
     req = Request(url, headers={'User-Agent':'Mozilla/5.0','Accept':'application/json,text/html;q=0.9'})
-    with urlopen(req, timeout=30) as response:
-        return response.read().decode('utf-8')
+    for attempt in range(3):
+        try:
+            with urlopen(req, timeout=30) as response:
+                return response.read().decode('utf-8')
+        except HTTPError as exc:
+            if exc.code in (400, 401, 403, 404) or attempt == 2:
+                raise
+            retry_after = exc.headers.get('Retry-After') if exc.headers else None
+            delay = min(15, int(retry_after)) if retry_after and retry_after.isdigit() else 3 * (2 ** attempt)
+            time.sleep(delay)
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(3 * (2 ** attempt))
 
 def number(n):
     if isinstance(n, bool) or not isinstance(n, (int, str)) or not re.fullmatch(r'\d+', str(n)):
