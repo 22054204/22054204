@@ -1,0 +1,52 @@
+name: Update combined solved count
+
+on:
+  workflow_run:
+    workflows: ["Update LeetCode card", "Update GFG and TUF cards"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-total-stats.yml'
+      - 'scripts/update_total_stats.py'
+      - 'scripts/test_total_stats.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-combined-solved-count
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test combined counter
+        run: python3 -m unittest discover -s scripts -p test_total_stats.py -v
+      - name: Refresh combined counter from latest committed cards
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/update_total_stats.py
+            git add assets/total.svg README.md
+            if git diff --cached --quiet; then
+              echo 'Combined count unchanged.'
+              exit 0
+            fi
+            git commit -m 'Update combined solved count'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
+          exit 1
