@@ -66,7 +66,7 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
   </a>
   <br/>
   <a href="https://www.geeksforgeeks.org/profile/ranjan22054204">
-    <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/gfg.svg?v=ca11949af607073e21aceaa87e1cb27279051603" width="316" alt="GeeksforGeeks Stats" />
+    <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/gfg.svg?v=9893c8959e137c3e6aa0ce58158a48bc8a6de9ec" width="316" alt="GeeksforGeeks Stats" />
   </a>
   <a href="https://takeuforward.org/profile/ranjan_22054204">
     <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/tuf.svg?v=cdaef6b45c2d587fc9752d46c036d2d73ed203bf" width="316" alt="takeUforward Stats" />
