@@ -58,7 +58,7 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/total.svg?v=578-46-67" width="640" alt="Total Problems Solved Across Platforms" />
+  <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/total.svg?v=579-46-67" width="640" alt="Total Problems Solved Across Platforms" />
   <br/>
 
   <a href="https://leetcode.com/u/ranjan_22054204/">
