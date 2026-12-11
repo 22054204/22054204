@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="154" viewBox="0 0 660 154" role="img" aria-labelledby="title desc">
-<title id="title">Total problems solved: 698</title>
-<desc id="desc">LeetCode 582, GeeksforGeeks 49, takeUforward 67. Combined platform counts; problems may overlap.</desc>
+<title id="title">Total problems solved: 699</title>
+<desc id="desc">LeetCode 583, GeeksforGeeks 49, takeUforward 67. Combined platform counts; problems may overlap.</desc>
 <rect x="2" y="2" width="656" height="150" rx="12" fill="#0d1117" stroke="#303d50" stroke-width="1.5"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
 <text x="330" y="27" font-size="15" font-weight="bold" fill="#9ca9bc">TOTAL PROBLEMS SOLVED</text>
-<text x="330" y="67" font-size="36" font-weight="bold" fill="#58a6ff">698</text>
+<text x="330" y="67" font-size="36" font-weight="bold" fill="#58a6ff">699</text>
 <line x1="25" x2="635" y1="82" y2="82" stroke="#303d50"/>
 <text x="120" y="106" font-size="13" fill="#ffb454">LeetCode</text>
 <text x="330" y="106" font-size="13" fill="#52b788">GeeksforGeeks</text>
 <text x="540" y="106" font-size="13" fill="#fb6467">takeUforward</text>
-<text x="120" y="130" font-size="20" font-weight="bold" fill="#e6edf3">582</text>
+<text x="120" y="130" font-size="20" font-weight="bold" fill="#e6edf3">583</text>
 <text x="330" y="130" font-size="20" font-weight="bold" fill="#e6edf3">49</text>
 <text x="540" y="130" font-size="20" font-weight="bold" fill="#e6edf3">67</text>
 <text x="330" y="145" font-size="9" fill="#9ca9bc">Combined platform counts (may include overlapping problems)</text>
