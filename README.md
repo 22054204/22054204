@@ -62,7 +62,7 @@ Computer Science & Engineering graduate from **KIIT University (2026)**, focused
   <br/>
 
   <a href="https://leetcode.com/u/ranjan_22054204/">
-    <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/leetcode.svg?v=c0ea1cf60e73022dec39a36e2d8072776682f3ab" width="640" alt="LeetCode Stats" />
+    <img src="https://raw.githubusercontent.com/22054204/22054204/main/assets/leetcode.svg?v=9d545b6de5f509fcd5a81c5dc801d6f4e8942779" width="640" alt="LeetCode Stats" />
   </a>
   <br/>
   <a href="https://www.geeksforgeeks.org/profile/ranjan22054204">
